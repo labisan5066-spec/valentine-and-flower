@@ -1,0 +1,58 @@
+body{
+font-family:sans-serif;
+background:#ffeef2;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:20px;
+text-align:center;
+width:320px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+button{
+background:#ff7aa2;
+border:none;
+padding:10px 20px;
+border-radius:10px;
+color:white;
+cursor:pointer;
+}
+
+.hidden{
+display:none;
+}
+
+#flowerImg{
+width:180px;
+animation:fadeUp .7s ease;
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(20px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+/* 🌸 พื้นหลังรูป */
+body{
+  background-image: url("bg.jpg"); /* เปลี่ยนชื่อไฟล์ได้ */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 💗 overlay ฟุ้งชมพูอ่อน */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:rgba(255,238,242,0.75);
+  backdrop-filter: blur(2px);
+  z-index:-1;
+}
